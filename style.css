@@ -1,0 +1,602 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    --naranja: #f47721;
+    --naranja-oscuro: #d95f10;
+    --negro: #202124;
+    --fondo: #202124;
+    --tarjeta: #2b2d31;
+    --tarjeta-hover: #34373c;
+    --texto: #f5f5f5;
+    --gris: #c0c0c0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+    min-height: 100vh;
+}
+
+/* ENCABEZADO */
+
+.barra {
+    min-height: 94px;
+    padding: 12px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #191a1d;
+}
+
+.barra-colegio {
+    background: #191a1d;
+    border-bottom: 3px solid var(--naranja);
+}
+
+.identidad-colegio {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.enlace-identidad {
+    color: inherit;
+    text-decoration: none;
+}
+
+.logo-colegio {
+    width: 76px;
+    height: 76px;
+    object-fit: contain;
+    border-radius: 8px;
+    background: white;
+}
+
+.nombre-colegio {
+    font-size: 24px;
+    font-weight: 800;
+    color: white;
+}
+
+.subnombre {
+    display: block;
+    color: #bdbdbd;
+    font-size: 13px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+.enlace {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.enlace:hover {
+    color: var(--naranja);
+}
+
+/* PÁGINA PRINCIPAL */
+
+.portada {
+    min-height: calc(100vh - 140px);
+    padding: 70px 8%;
+    display: grid;
+    grid-template-columns: 1fr 1.05fr;
+    align-items: center;
+    gap: 55px;
+}
+
+.etiqueta {
+    color: var(--naranja);
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: clamp(42px, 5vw, 64px);
+    line-height: 1.08;
+    margin-bottom: 22px;
+    color: white;
+}
+
+.portada h1 span {
+    color: var(--naranja);
+}
+
+.portada-texto > p:not(.etiqueta) {
+    color: #c5c5c5;
+    line-height: 1.8;
+    max-width: 490px;
+    margin-bottom: 30px;
+    font-size: 17px;
+}
+
+.boton {
+    display: inline-block;
+    border: 0;
+    border-radius: 7px;
+    background: var(--naranja);
+    color: white;
+    padding: 16px 29px;
+    font-size: 14px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.boton:hover {
+    background: var(--naranja-oscuro);
+    transform: translateY(-2px);
+}
+
+.portada-imagen {
+    width: 100%;
+}
+
+.imagen-reservas {
+    display: block;
+    width: 100%;
+    height: 390px;
+    object-fit: cover;
+    border-radius: 16px;
+    background: #333;
+    border: 3px solid var(--naranja);
+    box-shadow: 8px 8px 0 #713b1d;
+}
+
+/* PIE DE PÁGINA */
+
+footer {
+    text-align: center;
+    padding: 18px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+/* PANELES Y FORMULARIOS */
+
+.contenedor-centro {
+    min-height: calc(100vh - 94px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 35px 16px;
+}
+
+.panel {
+    background: var(--tarjeta);
+    color: white;
+    border: 1px solid #414349;
+    border-radius: 14px;
+    padding: 32px;
+    box-shadow: 0 12px 35px #00000035;
+    width: 100%;
+}
+
+.acceso-panel {
+    max-width: 490px;
+}
+
+.seleccion-panel {
+    max-width: 760px;
+}
+
+.acceso-panel h1,
+.seleccion-panel h1 {
+    font-size: 34px;
+    color: white;
+}
+
+.texto-suave {
+    color: #c5c5c5;
+    line-height: 1.6;
+    margin: 8px 0 20px;
+}
+
+/* SELECCIÓN DE USUARIO */
+
+.roles {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    margin-top: 28px;
+}
+
+.rol-card {
+    background: #34373c;
+    color: white;
+    border: 1px solid #4b4e54;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: .2s;
+}
+
+.rol-card:hover {
+    background: #3b3e44;
+    border-color: var(--naranja);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px #00000030;
+}
+
+.rol-icono {
+    width: 48px;
+    height: 48px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--naranja);
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.rol-card strong {
+    font-size: 22px;
+    color: white;
+}
+
+.rol-card small {
+    color: #c5c5c5;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.rol-accion {
+    color: #ff984f;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+/* PESTAÑAS */
+
+.pestanas {
+    display: flex;
+    border-bottom: 1px solid #505258;
+    margin: 25px 0;
+    gap: 8px;
+}
+
+.pestana {
+    background: transparent;
+    border: 0;
+    padding: 12px;
+    cursor: pointer;
+    color: #bdbdbd;
+    font-weight: bold;
+}
+
+.pestana.activa {
+    color: var(--naranja);
+    border-bottom: 3px solid var(--naranja);
+}
+
+/* CAMPOS DE FORMULARIO */
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 14px;
+    margin: 15px 0 7px;
+    color: white;
+}
+
+input,
+select {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #50545b;
+    border-radius: 6px;
+    font: inherit;
+    background: #3a3d43;
+    color: white;
+}
+
+input::placeholder {
+    color: #b5b5b5;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #f4772170;
+    border-color: var(--naranja);
+}
+
+.oculto {
+    display: none !important;
+}
+
+.ancho {
+    width: 100%;
+    margin-top: 22px;
+}
+
+.mensaje {
+    margin-top: 16px;
+    font-weight: bold;
+    color: #49c783;
+}
+
+.mensaje.error {
+    color: #ff7777;
+}
+
+.volver {
+    display: inline-block;
+    margin-top: 18px;
+    color: #c0c0c0;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.volver:hover {
+    color: var(--naranja);
+}
+
+/* CONTENIDO DE RESERVAS */
+
+.contenido {
+    width: min(1120px, 92%);
+    margin: 45px auto;
+}
+
+.encabezado-pagina {
+    margin-bottom: 25px;
+}
+
+.encabezado-pagina h1 {
+    font-size: 40px;
+}
+
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 22px;
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+/* ASIENTOS */
+
+.asientos-cabecera {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin: 35px 0 20px;
+}
+
+.asientos-cabecera h2,
+.tabla-titulo h2 {
+    font-size: 21px;
+    color: white;
+}
+
+.leyenda {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    font-size: 12px;
+    color: #c0c0c0;
+}
+
+.leyenda span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.leyenda i {
+    width: 12px;
+    height: 12px;
+    display: inline-block;
+    border-radius: 3px;
+}
+
+.libre {
+    background: #22a45a;
+}
+
+.ocupado {
+    background: #d83b32;
+}
+
+.elegido {
+    background: var(--naranja);
+}
+
+.frente-aula {
+    max-width: 600px;
+    margin: 15px auto 20px;
+    padding: 10px;
+    background: #3a3d43;
+    border-radius: 5px;
+    text-align: center;
+    color: #ddd;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.asientos {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(42px, 1fr));
+    gap: 12px;
+    max-width: 600px;
+    margin: 20px auto;
+}
+
+.asiento {
+    border: 0;
+    padding: 14px 4px;
+    border-radius: 7px;
+    background: #22a45a;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.asiento:hover:not(:disabled) {
+    filter: brightness(.9);
+}
+
+.asiento.seleccionado {
+    background: var(--naranja);
+}
+
+.asiento:disabled {
+    background: #d83b32;
+    cursor: not-allowed;
+    opacity: .9;
+}
+
+#form-reserva > .boton {
+    margin-top: 18px;
+}
+
+/* TABLA DE RESERVAS */
+
+.tabla-titulo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    gap: 12px;
+}
+
+.contador {
+    color: var(--naranja);
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.tabla-scroll {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 700px;
+}
+
+th,
+td {
+    text-align: left;
+    padding: 14px 12px;
+    border-bottom: 1px solid #45474d;
+    font-size: 13px;
+    color: #eee;
+}
+
+th {
+    background: #191a1d;
+    color: white;
+}
+
+tr:hover td {
+    background: #34373c;
+}
+
+.estado {
+    color: #49c783;
+    font-weight: bold;
+}
+
+/* BOTONES SECUNDARIOS */
+
+.boton-salir {
+    background: #34373c;
+    color: white;
+    border: 1px solid #555960;
+    border-radius: 5px;
+    padding: 9px 13px;
+    cursor: pointer;
+}
+
+.boton-salir:hover {
+    border-color: var(--naranja);
+    color: var(--naranja);
+}
+
+.boton-secundario {
+    margin-top: 22px;
+}
+
+/* ADAPTACIÓN A CELULARES */
+
+@media(max-width:760px) {
+
+    .barra {
+        padding: 12px 5%;
+    }
+
+    .nombre-colegio {
+        font-size: 18px;
+    }
+
+    .logo-colegio {
+        width: 58px;
+        height: 58px;
+    }
+
+    .portada {
+        grid-template-columns: 1fr;
+        padding: 45px 7%;
+        gap: 35px;
+    }
+
+    .imagen-reservas {
+        height: 270px;
+    }
+
+    .roles {
+        grid-template-columns: 1fr;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+
+    .contenido {
+        margin: 30px auto;
+    }
+
+    .panel {
+        padding: 21px;
+    }
+
+    nav {
+        gap: 10px;
+    }
+
+    .asientos {
+        grid-template-columns: repeat(4, minmax(40px, 1fr));
+    }
+}

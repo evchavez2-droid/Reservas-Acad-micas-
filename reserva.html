@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservar un puesto</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body onload="prepararReserva()">
+<header class="barra barra-colegio"><a class="identidad-colegio enlace-identidad" href="index.html">
+<img class="logo-colegio" src="logo-colegio.png" alt="Logo del colegio"><div><p class="nombre-colegio">Martha Bucaram de Roldós</p><span class="subnombre">Sistema de reservas académicas</span></div></a>
+<nav><a class="enlace" href="tabla_reserva.html">Reservas</a><button class="boton-salir" onclick="cerrarSesion()">Salir</button></nav></header>
+<main class="contenido"><div class="encabezado-pagina"><p class="etiqueta" id="saludo-rol">PANEL DE RESERVAS</p><h1>Reserva tu puesto</h1><p class="texto-suave" id="saludo-usuario"></p></div>
+<section class="panel"><form id="form-reserva"><div class="form-grid">
+<div class="campo-completo"><label for="espacio">Selecciona el lugar</label><select id="espacio" required></select></div>
+<div><label for="fecha">Fecha</label><input id="fecha" type="date" required></div>
+<div><label for="hora-inicio">Hora de inicio</label><input id="hora-inicio" type="time" required></div>
+<div><label for="hora-fin">¿Hasta qué hora?</label><input id="hora-fin" type="time" required></div>
+</div>
+<div class="asientos-cabecera"><h2>Elige tu puesto</h2><div class="leyenda"><span><i class="libre"></i> Disponible</span><span><i class="ocupado"></i> No disponible</span><span><i class="elegido"></i> Seleccionado</span></div></div>
+<div class="frente-aula">PARTE DELANTERA</div><div id="asientos" class="asientos"></div>
+<p id="estado-puesto" class="texto-suave">Selecciona fecha y horario para consultar los puestos.</p><input type="hidden" id="puesto-elegido">
+<button class="boton" type="submit">CONFIRMAR RESERVA</button></form><p id="mensaje-reserva" class="mensaje" aria-live="polite"></p></section></main></body></html>

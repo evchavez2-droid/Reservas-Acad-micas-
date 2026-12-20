@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reservas registradas</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body onload="mostrarTabla()">
+<header class="barra barra-colegio"><a class="identidad-colegio enlace-identidad" href="index.html">
+<img class="logo-colegio" src="logo-colegio.png" alt="Logo del colegio"><div><p class="nombre-colegio">Martha Bucaram de Roldós</p><span class="subnombre">Sistema de reservas académicas</span></div></a>
+<nav><a class="enlace" href="reserva.html">Nueva reserva</a><button class="boton-salir" onclick="cerrarSesion()">Salir</button></nav></header>
+<main class="contenido"><div class="encabezado-pagina"><p class="etiqueta">REGISTRO DE RESERVAS</p><h1 id="titulo-tabla">Sitios reservados</h1><p class="texto-suave" id="descripcion-tabla">Consulta las reservas de tu tipo de usuario.</p></div>
+<section class="panel"><div class="tabla-titulo"><h2>Reservas registradas</h2><span id="total-reservas" class="contador">0 reservas</span></div>
+<div class="tabla-scroll"><table><thead><tr><th>Usuario</th><th>Lugar</th><th>Puesto</th><th>Fecha</th><th>Desde</th><th>Hasta</th><th>Estado</th></tr></thead><tbody id="cuerpo-tabla"></tbody></table></div>
+<p id="tabla-vacia" class="texto-suave">Todavía no hay reservas registradas para este tipo de usuario.</p></section>
+<a class="boton boton-secundario" href="reserva.html">HACER OTRA RESERVA</a></main></body></html>

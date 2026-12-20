@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Acceso de usuario</title><link rel="stylesheet" href="style.css"><script src="script.js" defer></script></head>
+<body onload="prepararLogin()">
+<header class="barra barra-colegio"><a class="identidad-colegio enlace-identidad" href="index.html">
+<img class="logo-colegio" src="logo-colegio.png" alt="Logo del colegio"><div><p class="nombre-colegio">Martha Bucaram de Roldós</p><span class="subnombre">Sistema de reservas académicas</span></div></a></header>
+<main class="contenedor-centro"><section class="panel acceso-panel">
+<p class="etiqueta" id="tipo-etiqueta">ACCESO</p><h1 id="titulo-login">Inicia sesión o regístrate</h1><p class="texto-suave">Ingresa tus datos para continuar.</p>
+<div class="pestanas"><button type="button" class="pestana activa" id="pestana-login" onclick="mostrarFormulario('login')">Iniciar sesión</button><button type="button" class="pestana" id="pestana-registro" onclick="mostrarFormulario('registro')">Registrarse</button></div>
+<form id="form-login"><label for="usuario-login">Nombre</label><input id="usuario-login" type="text" placeholder="Escribe tu nombre" required>
+<label for="clave-login">Contraseña</label><input id="clave-login" type="password" placeholder="Escribe tu contraseña" required><button class="boton ancho" type="submit">INGRESAR</button></form>
+<form id="form-registro" class="oculto"><label for="nombre-registro">Nombre completo</label><input id="nombre-registro" type="text" placeholder="Escribe tu nombre completo" required>
+<div id="datos-estudiante"><label for="curso-registro">Curso</label><input id="curso-registro" type="text" placeholder="Ejemplo: 2do Bachillerato"></div>
+<div id="datos-profesor" class="oculto"><label for="especialidad-registro">Especialidad</label><input id="especialidad-registro" type="text" placeholder="Ejemplo: Matemáticas">
+<label for="area-registro">Área o asignatura que imparte</label><input id="area-registro" type="text" placeholder="Ejemplo: Ciencias Naturales"></div>
+<label for="clave-registro">Contraseña</label><input id="clave-registro" type="password" placeholder="Crea una contraseña" minlength="4" required><button class="boton ancho" type="submit">CREAR CUENTA</button></form>
+<p id="mensaje-acceso" class="mensaje" aria-live="polite"></p><a class="volver" href="tipo_usuario.html">Volver a selección de usuario</a>
+</section></main></body></html>
